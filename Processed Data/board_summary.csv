@@ -1,0 +1,5 @@
+config,N,n_snakes,n_ladders,board_seed,reward_goal,reward_ladder,reward_normal,reward_snake,reward_invalid,bfs_rolls,bfs_dice,episode_limit,positive_loop,loop_reward_per_lap
+exp1_N30,30,3,3,2,100.0,20.0,-1.0,-20.0,-10.0,4,6-1-6-5,20,False,
+exp2_N50,50,5,5,2,100.0,20.0,-1.0,-20.0,-10.0,5,5-5-3-6-6,20,False,
+exp3_N100,100,8,8,2,100.0,20.0,-1.0,-20.0,-10.0,9,2-6-4-6-6-6-6-6-6,36,True,15.0
+exp3b_N100_ladder0,100,8,8,2,100.0,0.0,-1.0,-20.0,-10.0,9,2-6-4-6-6-6-6-6-6,36,False,

@@ -1,0 +1,8 @@
+gymnasium>=1.0
+stable-baselines3>=2.3   # only needed for notebook 03 (DQN / PPO / A2C)
+torch                    # only needed for notebook 03
+numpy
+pandas
+matplotlib
+jupyter                  # to open and run the notebooks
+ipykernel
